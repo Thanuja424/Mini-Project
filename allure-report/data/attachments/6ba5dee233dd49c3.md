@@ -1,0 +1,442 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "Rediff.com logo" [ref=e6]:
+      - /url: https://www.rediff.com
+      - img "Rediff.com logo" [ref=e7]
+    - generic [ref=e8]:
+      - link "Rediffmail" [ref=e9]:
+        - /url: https://mail.rediff.com/cgi-bin/login.cgi
+      - link "Money" [ref=e10]:
+        - /url: https://money.rediff.com/
+      - link "Enterprise Email" [ref=e11]:
+        - /url: https://workmail.rediff.com/
+      - link "Business Email" [ref=e12]:
+        - /url: https://businessemail.rediff.com/
+      - link "rediffGURUS" [ref=e13]:
+        - /url: https://gurus.rediff.com/
+      - link "rediff-TV New" [ref=e14]:
+        - /url: https://tv.rediff.com?utm_source=rediff_home_icon&utm_medium=pc&utm_campaign=redifftv&utm_content=redifftv_rediff_home_icon_pc
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e19]:
+        - paragraph [ref=e20]: Advertisement
+        - insertion [ref=e21]
+      - generic [ref=e23]:
+        - heading "Sign in" [level=2] [ref=e25]
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - generic [ref=e29]: "Rediffmail ID :"
+            - generic [ref=e30]:
+              - textbox [ref=e31]
+              - generic [ref=e32]: "@rediffmail.com"
+          - generic [ref=e33]:
+            - generic [ref=e34]: "Password :"
+            - generic [ref=e35]:
+              - textbox [ref=e36]
+              - generic [ref=e37] [cursor=pointer]: 👁︎
+          - link "Forgot password?" [ref=e40]:
+            - /url: https://register.rediff.com/utilities/newforgot/index.php?FormName=showlogin
+          - generic [ref=e41]:
+            - checkbox "Remember my email ID on this computer" [checked] [ref=e42]
+            - generic [ref=e43]: Remember my email ID on this computer
+          - button "Log In" [ref=e44] [cursor=pointer]
+        - paragraph [ref=e46]:
+          - text: New User?
+          - link "Get a new Rediffmail ID" [ref=e47]:
+            - /url: //register.rediff.com/register/register.php?FormName=user_details
+    - generic [ref=e48]:
+      - list [ref=e49]:
+        - listitem [ref=e50]:
+          - link [ref=e51]:
+            - /url: https://www.rediff.com/news/report/several-patients-killed-staff-injured-after-massive-fire-at-odisha-hospital/20260316.htm
+            - img [ref=e52]
+        - listitem [ref=e53]:
+          - link "10 patients killed, 11 staff injured after massive fire at Odisha hospital" [ref=e54]:
+            - /url: https://www.rediff.com/news/report/several-patients-killed-staff-injured-after-massive-fire-at-odisha-hospital/20260316.htm
+      - list [ref=e55]:
+        - listitem [ref=e56]:
+          - link [ref=e57]:
+            - /url: https://www.rediff.com/getahead/report/the-inspiring-journey-of-sreeja-upsc-air-57/20260316.htm
+            - img [ref=e58]
+        - listitem [ref=e59]:
+          - link "The Inspiring Journey Of Sreeja, UPSC AIR 57" [ref=e60]:
+            - /url: https://www.rediff.com/getahead/report/the-inspiring-journey-of-sreeja-upsc-air-57/20260316.htm
+      - list [ref=e61]:
+        - listitem [ref=e62]:
+          - link [ref=e63]:
+            - /url: https://www.rediff.com/movies/report/oscars-2026-priyanka-chopra-nick-jonas-look-romantic/20260316.htm
+            - img [ref=e64]
+        - listitem [ref=e65]:
+          - 'link "Oscars 2026: Priyanka Chopra-Nick Jonas Look Romantic" [ref=e66]':
+            - /url: https://www.rediff.com/movies/report/oscars-2026-priyanka-chopra-nick-jonas-look-romantic/20260316.htm
+      - list [ref=e67]:
+        - listitem [ref=e68]:
+          - link [ref=e69]:
+            - /url: https://www.rediff.com/news/column/shyam-saran-india-should-have-been-better-prepared-for-gulf-war/20260316.htm
+            - img [ref=e70]
+        - listitem [ref=e71]:
+          - link "India Should Have Been Better Prepared For Gulf War" [ref=e72]:
+            - /url: https://www.rediff.com/news/column/shyam-saran-india-should-have-been-better-prepared-for-gulf-war/20260316.htm
+      - list [ref=e73]:
+        - listitem [ref=e74]:
+          - link [ref=e75]:
+            - /url: https://www.rediff.com/sports/report/aryna-sabalenka-edges-rybakina-in-final-to-end-indian-wells-hoodoo/20260316.htm
+            - img [ref=e76]
+        - listitem [ref=e77]:
+          - link "Aryna Sabalenka edges Rybakina in final to end Indian Wells hoodoo!" [ref=e78]:
+            - /url: https://www.rediff.com/sports/report/aryna-sabalenka-edges-rybakina-in-final-to-end-indian-wells-hoodoo/20260316.htm
+      - list [ref=e79]:
+        - listitem [ref=e80]:
+          - link [ref=e81]:
+            - /url: https://www.rediff.com/movies/special/alia-bhatt-the-forever-sunshine-girl/20260316.htm
+            - img [ref=e82]
+        - listitem [ref=e83]:
+          - 'link "Alia Bhatt: The Forever Sunshine Girl" [ref=e84]':
+            - /url: https://www.rediff.com/movies/special/alia-bhatt-the-forever-sunshine-girl/20260316.htm
+      - list [ref=e85]:
+        - listitem [ref=e86]:
+          - link [ref=e87]:
+            - /url: https://www.rediff.com/getahead/report/lenovo-thinkpad-x13-gen-6-with-amd-starts-at-rs-162282/20260316.htm
+            - img [ref=e88]
+        - listitem [ref=e89]:
+          - link "Lenovo ThinkPad X13 Gen 6 With AMD Starts At Rs 162,282" [ref=e90]:
+            - /url: https://www.rediff.com/getahead/report/lenovo-thinkpad-x13-gen-6-with-amd-starts-at-rs-162282/20260316.htm
+      - list [ref=e91]:
+        - listitem [ref=e92]:
+          - link [ref=e93]:
+            - /url: https://www.rediff.com/movies/report/oscars-2026-jessie-buckley-michael-jordan-win/20260316.htm
+            - img [ref=e94]
+        - listitem [ref=e95]:
+          - 'link "Oscars 2026: Jessie Buckley, Michael Jordan Win" [ref=e96]':
+            - /url: https://www.rediff.com/movies/report/oscars-2026-jessie-buckley-michael-jordan-win/20260316.htm
+    - generic [ref=e97]:
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - heading "sports" [level=4] [ref=e101]:
+              - link "sports" [ref=e102]:
+                - /url: https://www.rediff.com/sports
+            - heading "Jannik Sinner wins first Indian Wells title to join Federer, Djokovic in elite list" [level=5] [ref=e103]:
+              - link "Jannik Sinner wins first Indian Wells title to join Federer, Djokovic in elite list" [ref=e104]:
+                - /url: https://www.rediff.com/sports/report/jannik-sinner-wins-first-indian-wells-title-to-join-federer-djokovic-in-elite-list/20260316.htm
+                - img "Jannik Sinner wins first Indian Wells title to join Federer, Djokovic in elite list" [ref=e105]
+            - heading "Jannik Sinner wins first Indian Wells title to join Federer, Djokovic in elite list" [level=2] [ref=e106]:
+              - link "Jannik Sinner wins first Indian Wells title to join Federer, Djokovic in elite list" [ref=e107]:
+                - /url: https://www.rediff.com/sports/report/jannik-sinner-wins-first-indian-wells-title-to-join-federer-djokovic-in-elite-list/20260316.htm
+            - paragraph [ref=e108]:
+              - link "More sports stories >" [ref=e109]:
+                - /url: https://www.rediff.com/sports
+          - generic [ref=e110]:
+            - heading "sports" [level=4] [ref=e111]:
+              - link "sports" [ref=e112]:
+                - /url: https://www.rediff.com/sports
+            - 'heading "LaLiga: Barcelona ease past Sevilla, maintain lead at top" [level=5] [ref=e113]':
+              - 'link "LaLiga: Barcelona ease past Sevilla, maintain lead at top" [ref=e114]':
+                - /url: https://www.rediff.com/sports/report/laliga-barcelona-trounce-sevilla-maintain-lead-at-top/20260315.htm
+                - 'img "LaLiga: Barcelona ease past Sevilla, maintain lead at top" [ref=e115]'
+            - 'heading "LaLiga: Barcelona ease past Sevilla, maintain lead at top" [level=2] [ref=e116]':
+              - 'link "LaLiga: Barcelona ease past Sevilla, maintain lead at top" [ref=e117]':
+                - /url: https://www.rediff.com/sports/report/laliga-barcelona-trounce-sevilla-maintain-lead-at-top/20260315.htm
+            - paragraph [ref=e118]:
+              - link "More sports stories >" [ref=e119]:
+                - /url: https://www.rediff.com/sports
+          - generic [ref=e120]:
+            - heading "news" [level=4] [ref=e121]:
+              - link "news" [ref=e122]:
+                - /url: https://www.rediff.com/news
+            - heading "TDP MP and Former MLA Detained in Hyderabad Farmhouse Drug Raid" [level=5] [ref=e123]:
+              - link "TDP MP and Former MLA Detained in Hyderabad Farmhouse Drug Raid" [ref=e124]:
+                - /url: https://www.rediff.com/news/report/telangana-mp-ex-mla-test-positive-for-drugs/20260316.htm
+                - img "TDP MP and Former MLA Detained in Hyderabad Farmhouse Drug Raid" [ref=e125]
+            - heading "TDP MP and Former MLA Detained in Hyderabad Farmhouse Drug Raid" [level=2] [ref=e126]:
+              - link "TDP MP and Former MLA Detained in Hyderabad Farmhouse Drug Raid" [ref=e127]:
+                - /url: https://www.rediff.com/news/report/telangana-mp-ex-mla-test-positive-for-drugs/20260316.htm
+            - paragraph [ref=e128]:
+              - link "More news stories >" [ref=e129]:
+                - /url: https://www.rediff.com/news
+        - generic [ref=e130]:
+          - generic:
+            - insertion
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - heading "news" [level=4] [ref=e134]:
+            - link "news" [ref=e135]:
+              - /url: https://www.rediff.com/news
+          - heading "Students Urged to Embrace AI Wisely, Not Fear It" [level=5] [ref=e136]:
+            - link "Students Urged to Embrace AI Wisely, Not Fear It" [ref=e137]:
+              - /url: https://www.rediff.com/news/report/ai-use-it-wisely-dinesh-bhoyar-to-students/20260315.htm
+              - img "Students Urged to Embrace AI Wisely, Not Fear It" [ref=e138]
+          - heading "Students Urged to Embrace AI Wisely, Not Fear It" [level=2] [ref=e139]:
+            - link "Students Urged to Embrace AI Wisely, Not Fear It" [ref=e140]:
+              - /url: https://www.rediff.com/news/report/ai-use-it-wisely-dinesh-bhoyar-to-students/20260315.htm
+          - paragraph [ref=e141]:
+            - link "More news stories >" [ref=e142]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e143]:
+          - heading "news" [level=4] [ref=e144]:
+            - link "news" [ref=e145]:
+              - /url: https://www.rediff.com/news
+          - heading "Director to Take 'Love Jihad' Claim in Viral Kumbh Girl's Marriage to MP Chief Minister" [level=5] [ref=e146]:
+            - link "Director to Take 'Love Jihad' Claim in Viral Kumbh Girl's Marriage to MP Chief Minister" [ref=e147]:
+              - /url: https://www.rediff.com/news/report/kumbh-girls-wedding-love-jihad-claim/20260315.htm
+              - img "Director to Take 'Love Jihad' Claim in Viral Kumbh Girl's Marriage to MP Chief Minister" [ref=e148]
+          - heading "Director to Take 'Love Jihad' Claim in Viral Kumbh Girl's Marriage to MP Chief Minister" [level=2] [ref=e149]:
+            - link "Director to Take 'Love Jihad' Claim in Viral Kumbh Girl's Marriage to MP Chief Minister" [ref=e150]:
+              - /url: https://www.rediff.com/news/report/kumbh-girls-wedding-love-jihad-claim/20260315.htm
+          - paragraph [ref=e151]:
+            - link "More news stories >" [ref=e152]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e153]:
+          - heading "sports" [level=4] [ref=e154]:
+            - link "sports" [ref=e155]:
+              - /url: https://www.rediff.com/sports
+          - heading "Mumbai City FC Defeat Inter Kashi in Close ISL Match" [level=5] [ref=e156]:
+            - link "Mumbai City FC Defeat Inter Kashi in Close ISL Match" [ref=e157]:
+              - /url: https://www.rediff.com/sports/report/mumbai-city-edge-inter-kashi-in-thrilling-isl-clash/20260315.htm
+              - img "Mumbai City FC Defeat Inter Kashi in Close ISL Match" [ref=e158]
+          - heading "Mumbai City FC Defeat Inter Kashi in Close ISL Match" [level=2] [ref=e159]:
+            - link "Mumbai City FC Defeat Inter Kashi in Close ISL Match" [ref=e160]:
+              - /url: https://www.rediff.com/sports/report/mumbai-city-edge-inter-kashi-in-thrilling-isl-clash/20260315.htm
+          - paragraph [ref=e161]:
+            - link "More sports stories >" [ref=e162]:
+              - /url: https://www.rediff.com/sports
+        - generic [ref=e163]:
+          - heading "sports" [level=4] [ref=e164]:
+            - link "sports" [ref=e165]:
+              - /url: https://www.rediff.com/sports
+          - heading "Mubassina Mohammed Secures Gold in Long Jump at Indian Open" [level=5] [ref=e166]:
+            - link "Mubassina Mohammed Secures Gold in Long Jump at Indian Open" [ref=e167]:
+              - /url: https://www.rediff.com/sports/report/mubassina-mohammed-wins-long-jump-gold/20260315.htm
+              - img "Mubassina Mohammed Secures Gold in Long Jump at Indian Open" [ref=e168]
+          - heading "Mubassina Mohammed Secures Gold in Long Jump at Indian Open" [level=2] [ref=e169]:
+            - link "Mubassina Mohammed Secures Gold in Long Jump at Indian Open" [ref=e170]:
+              - /url: https://www.rediff.com/sports/report/mubassina-mohammed-wins-long-jump-gold/20260315.htm
+          - paragraph [ref=e171]:
+            - link "More sports stories >" [ref=e172]:
+              - /url: https://www.rediff.com/sports
+        - generic [ref=e173]:
+          - heading "business" [level=4] [ref=e174]:
+            - link "business" [ref=e175]:
+              - /url: https://www.rediff.com/business
+          - heading "Fitch warns costlier oil could lift inflation, slow India's growth in H1FY27" [level=5] [ref=e176]:
+            - link "Fitch warns costlier oil could lift inflation, slow India's growth in H1FY27" [ref=e177]:
+              - /url: https://www.rediff.com/business/report/fitch-warns-costlier-oil-could-lift-inflation-slow-indias-growth-in-h1fy27/20260315.htm
+              - img "Fitch warns costlier oil could lift inflation, slow India's growth in H1FY27" [ref=e178]
+          - heading "Fitch warns costlier oil could lift inflation, slow India's growth in H1FY27" [level=2] [ref=e179]:
+            - link "Fitch warns costlier oil could lift inflation, slow India's growth in H1FY27" [ref=e180]:
+              - /url: https://www.rediff.com/business/report/fitch-warns-costlier-oil-could-lift-inflation-slow-indias-growth-in-h1fy27/20260315.htm
+          - paragraph [ref=e181]:
+            - link "More business stories >" [ref=e182]:
+              - /url: https://www.rediff.com/business
+        - generic [ref=e183]:
+          - heading "sports" [level=4] [ref=e184]:
+            - link "sports" [ref=e185]:
+              - /url: https://www.rediff.com/sports
+          - heading "Spain vs Argentina 'Finalissima' match in Qatar cancelled amid West Asia conflict" [level=5] [ref=e186]:
+            - link "Spain vs Argentina 'Finalissima' match in Qatar cancelled amid West Asia conflict" [ref=e187]:
+              - /url: https://www.rediff.com/sports/report/spain-vs-argentina-finalissima-match-in-qatar-cancelled-amid-west-asia-conflict/20260315.htm
+              - img "Spain vs Argentina 'Finalissima' match in Qatar cancelled amid West Asia conflict" [ref=e188]
+          - heading "Spain vs Argentina 'Finalissima' match in Qatar cancelled amid West Asia conflict" [level=2] [ref=e189]:
+            - link "Spain vs Argentina 'Finalissima' match in Qatar cancelled amid West Asia conflict" [ref=e190]:
+              - /url: https://www.rediff.com/sports/report/spain-vs-argentina-finalissima-match-in-qatar-cancelled-amid-west-asia-conflict/20260315.htm
+          - paragraph [ref=e191]:
+            - link "More sports stories >" [ref=e192]:
+              - /url: https://www.rediff.com/sports
+        - generic [ref=e193]:
+          - heading "cricket" [level=4] [ref=e194]:
+            - link "cricket" [ref=e195]:
+              - /url: https://www.rediff.com/cricket
+          - heading "Shubman Gill sets sights on 2027 ODI World Cup win after near miss in 2023" [level=5] [ref=e196]:
+            - link "Shubman Gill sets sights on 2027 ODI World Cup win after near miss in 2023" [ref=e197]:
+              - /url: https://www.rediff.com/cricket/report/shubman-gill-sets-sights-on-2027-odi-world-cup-win-after-near-miss-in-2023/20260315.htm
+              - img "Shubman Gill sets sights on 2027 ODI World Cup win after near miss in 2023" [ref=e198]
+          - heading "Shubman Gill sets sights on 2027 ODI World Cup win after near miss in 2023" [level=2] [ref=e199]:
+            - link "Shubman Gill sets sights on 2027 ODI World Cup win after near miss in 2023" [ref=e200]:
+              - /url: https://www.rediff.com/cricket/report/shubman-gill-sets-sights-on-2027-odi-world-cup-win-after-near-miss-in-2023/20260315.htm
+          - paragraph [ref=e201]:
+            - link "More cricket stories >" [ref=e202]:
+              - /url: https://www.rediff.com/cricket
+        - generic [ref=e203]:
+          - heading "news" [level=4] [ref=e204]:
+            - link "news" [ref=e205]:
+              - /url: https://www.rediff.com/news
+          - 'heading "''Just for fun'': Trump warns of more strikes on Iran''s Kharg Island" [level=5] [ref=e206]':
+            - 'link "''Just for fun'': Trump warns of more strikes on Iran''s Kharg Island" [ref=e207]':
+              - /url: https://www.rediff.com/news/report/just-for-fun-trump-warns-of-more-strikes-on-irans-kharg-island/20260315.htm
+              - 'img "''Just for fun'': Trump warns of more strikes on Iran''s Kharg Island" [ref=e208]'
+          - 'heading "''Just for fun'': Trump warns of more strikes on Iran''s Kharg Island" [level=2] [ref=e209]':
+            - 'link "''Just for fun'': Trump warns of more strikes on Iran''s Kharg Island" [ref=e210]':
+              - /url: https://www.rediff.com/news/report/just-for-fun-trump-warns-of-more-strikes-on-irans-kharg-island/20260315.htm
+          - paragraph [ref=e211]:
+            - link "More news stories >" [ref=e212]:
+              - /url: https://www.rediff.com/news
+        - generic:
+          - insertion
+        - generic [ref=e213]:
+          - heading "news" [level=4] [ref=e214]:
+            - link "news" [ref=e215]:
+              - /url: https://www.rediff.com/news
+          - heading "TDP MP and Ex-MLA Detained After Hyderabad Farmhouse Drug Raid" [level=5] [ref=e216]:
+            - link "TDP MP and Ex-MLA Detained After Hyderabad Farmhouse Drug Raid" [ref=e217]:
+              - /url: https://www.rediff.com/news/report/telangana-mp-ex-mla-test-positive-for-drugs-1/20260315.htm
+              - img "TDP MP and Ex-MLA Detained After Hyderabad Farmhouse Drug Raid" [ref=e218]
+          - heading "TDP MP and Ex-MLA Detained After Hyderabad Farmhouse Drug Raid" [level=2] [ref=e219]:
+            - link "TDP MP and Ex-MLA Detained After Hyderabad Farmhouse Drug Raid" [ref=e220]:
+              - /url: https://www.rediff.com/news/report/telangana-mp-ex-mla-test-positive-for-drugs-1/20260315.htm
+          - paragraph [ref=e221]:
+            - link "More news stories >" [ref=e222]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e223]:
+          - heading "news" [level=4] [ref=e224]:
+            - link "news" [ref=e225]:
+              - /url: https://www.rediff.com/news
+          - 'heading "Fewer phases, delayed counting: Key changes in 5 state election" [level=5] [ref=e226]':
+            - 'link "Fewer phases, delayed counting: Key changes in 5 state election" [ref=e227]':
+              - /url: https://www.rediff.com/news/report/fewer-phases-delayed-counting-key-surprises-in-5-state-election/20260315.htm
+              - 'img "Fewer phases, delayed counting: Key changes in 5 state election" [ref=e228]'
+          - 'heading "Fewer phases, delayed counting: Key changes in 5 state election" [level=2] [ref=e229]':
+            - 'link "Fewer phases, delayed counting: Key changes in 5 state election" [ref=e230]':
+              - /url: https://www.rediff.com/news/report/fewer-phases-delayed-counting-key-surprises-in-5-state-election/20260315.htm
+          - paragraph [ref=e231]:
+            - link "More news stories >" [ref=e232]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e233]:
+          - heading "news" [level=4] [ref=e234]:
+            - link "news" [ref=e235]:
+              - /url: https://www.rediff.com/news
+          - heading "How RPF Busted Bihar Gang Drugging and Robbing Train Passengers" [level=5] [ref=e236]:
+            - link "How RPF Busted Bihar Gang Drugging and Robbing Train Passengers" [ref=e237]:
+              - /url: https://www.rediff.com/news/report/rpf-busts-gang-drugging-robbing-train-passengers/20260315.htm
+              - img "How RPF Busted Bihar Gang Drugging and Robbing Train Passengers" [ref=e238]
+          - heading "How RPF Busted Bihar Gang Drugging and Robbing Train Passengers" [level=2] [ref=e239]:
+            - link "How RPF Busted Bihar Gang Drugging and Robbing Train Passengers" [ref=e240]:
+              - /url: https://www.rediff.com/news/report/rpf-busts-gang-drugging-robbing-train-passengers/20260315.htm
+          - paragraph [ref=e241]:
+            - link "More news stories >" [ref=e242]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e243]:
+          - heading "news" [level=4] [ref=e244]:
+            - link "news" [ref=e245]:
+              - /url: https://www.rediff.com/news
+          - heading "EC announces assembly poll dates for WB, TN, Kerala, Assam, Puducherry" [level=5] [ref=e246]:
+            - link "EC announces assembly poll dates for WB, TN, Kerala, Assam, Puducherry" [ref=e247]:
+              - /url: https://www.rediff.com/news/report/15updates-on-election-commission-announcing-4-assembly-1-ut-election-dates/20260315.htm
+              - img "EC announces assembly poll dates for WB, TN, Kerala, Assam, Puducherry" [ref=e248]
+          - heading "EC announces assembly poll dates for WB, TN, Kerala, Assam, Puducherry" [level=2] [ref=e249]:
+            - link "EC announces assembly poll dates for WB, TN, Kerala, Assam, Puducherry" [ref=e250]:
+              - /url: https://www.rediff.com/news/report/15updates-on-election-commission-announcing-4-assembly-1-ut-election-dates/20260315.htm
+          - paragraph [ref=e251]:
+            - link "More news stories >" [ref=e252]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e253]:
+          - heading "news" [level=4] [ref=e254]:
+            - link "news" [ref=e255]:
+              - /url: https://www.rediff.com/news
+          - heading "EC chief ducks questions on Oppn move to remove him" [level=5] [ref=e256]:
+            - link "EC chief ducks questions on Oppn move to remove him" [ref=e257]:
+              - /url: https://www.rediff.com/news/report/ec-chief-ducks-questions-on-oppn-move-to-remove-him/20260315.htm
+              - img "EC chief ducks questions on Oppn move to remove him" [ref=e258]
+          - heading "EC chief ducks questions on Oppn move to remove him" [level=2] [ref=e259]:
+            - link "EC chief ducks questions on Oppn move to remove him" [ref=e260]:
+              - /url: https://www.rediff.com/news/report/ec-chief-ducks-questions-on-oppn-move-to-remove-him/20260315.htm
+          - paragraph [ref=e261]:
+            - link "More news stories >" [ref=e262]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e263]:
+          - heading "news" [level=4] [ref=e264]:
+            - link "news" [ref=e265]:
+              - /url: https://www.rediff.com/news
+          - heading "TDP MP and Former MLA Detained After Drug Bust at Hyderabad Farmhouse" [level=5] [ref=e266]:
+            - link "TDP MP and Former MLA Detained After Drug Bust at Hyderabad Farmhouse" [ref=e267]:
+              - /url: https://www.rediff.com/news/report/telangana-mp-ex-mla-test-positive-for-drugs/20260315.htm
+              - img "TDP MP and Former MLA Detained After Drug Bust at Hyderabad Farmhouse" [ref=e268]
+          - heading "TDP MP and Former MLA Detained After Drug Bust at Hyderabad Farmhouse" [level=2] [ref=e269]:
+            - link "TDP MP and Former MLA Detained After Drug Bust at Hyderabad Farmhouse" [ref=e270]:
+              - /url: https://www.rediff.com/news/report/telangana-mp-ex-mla-test-positive-for-drugs/20260315.htm
+          - paragraph [ref=e271]:
+            - link "More news stories >" [ref=e272]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e273]:
+          - heading "business" [level=4] [ref=e274]:
+            - link "business" [ref=e275]:
+              - /url: https://www.rediff.com/business
+          - heading "West Asia Conflict and US Fed Decision to Steer Equity Market This Week" [level=5] [ref=e276]:
+            - link "West Asia Conflict and US Fed Decision to Steer Equity Market This Week" [ref=e277]:
+              - /url: https://www.rediff.com/business/report/west-asia-conflict-and-us-fed-decision-to-steer-equity-market-this-week/20260315.htm
+              - img "West Asia Conflict and US Fed Decision to Steer Equity Market This Week" [ref=e278]
+          - heading "West Asia Conflict and US Fed Decision to Steer Equity Market This Week" [level=2] [ref=e279]:
+            - link "West Asia Conflict and US Fed Decision to Steer Equity Market This Week" [ref=e280]:
+              - /url: https://www.rediff.com/business/report/west-asia-conflict-and-us-fed-decision-to-steer-equity-market-this-week/20260315.htm
+          - paragraph [ref=e281]:
+            - link "More business stories >" [ref=e282]:
+              - /url: https://www.rediff.com/business
+        - generic [ref=e283]:
+          - heading "cricket" [level=4] [ref=e284]:
+            - link "cricket" [ref=e285]:
+              - /url: https://www.rediff.com/cricket
+          - heading "Vaibhav Sooryavanshi eyes IPL title with Rajasthan Royals after U-19 World Cup glory" [level=5] [ref=e286]:
+            - link "Vaibhav Sooryavanshi eyes IPL title with Rajasthan Royals after U-19 World Cup glory" [ref=e287]:
+              - /url: https://www.rediff.com/cricket/report/teen-sensation-vaibhav-sooryavanshi-aims-for-ipl-glory/20260315.htm
+              - img "Vaibhav Sooryavanshi eyes IPL title with Rajasthan Royals after U-19 World Cup glory" [ref=e288]
+          - heading "Vaibhav Sooryavanshi eyes IPL title with Rajasthan Royals after U-19 World Cup glory" [level=2] [ref=e289]:
+            - link "Vaibhav Sooryavanshi eyes IPL title with Rajasthan Royals after U-19 World Cup glory" [ref=e290]:
+              - /url: https://www.rediff.com/cricket/report/teen-sensation-vaibhav-sooryavanshi-aims-for-ipl-glory/20260315.htm
+          - paragraph [ref=e291]:
+            - link "More cricket stories >" [ref=e292]:
+              - /url: https://www.rediff.com/cricket
+        - generic [ref=e293]:
+          - heading "news" [level=4] [ref=e294]:
+            - link "news" [ref=e295]:
+              - /url: https://www.rediff.com/news
+          - heading "Five Arrested in Connection with AIIMS Rajkot Doctor's Suicide" [level=5] [ref=e296]:
+            - link "Five Arrested in Connection with AIIMS Rajkot Doctor's Suicide" [ref=e297]:
+              - /url: https://www.rediff.com/news/report/aiims-rajkot-intern-suicide-classmates-arrested/20260315.htm
+              - img "Five Arrested in Connection with AIIMS Rajkot Doctor's Suicide" [ref=e298]
+          - heading "Five Arrested in Connection with AIIMS Rajkot Doctor's Suicide" [level=2] [ref=e299]:
+            - link "Five Arrested in Connection with AIIMS Rajkot Doctor's Suicide" [ref=e300]:
+              - /url: https://www.rediff.com/news/report/aiims-rajkot-intern-suicide-classmates-arrested/20260315.htm
+          - paragraph [ref=e301]:
+            - link "More news stories >" [ref=e302]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e303]:
+          - heading "news" [level=4] [ref=e304]:
+            - link "news" [ref=e305]:
+              - /url: https://www.rediff.com/news
+          - heading "Pakistan Confirms Military Action Against Terrorist Hideouts in Afghanistan" [level=5] [ref=e306]:
+            - link "Pakistan Confirms Military Action Against Terrorist Hideouts in Afghanistan" [ref=e307]:
+              - /url: https://www.rediff.com/news/report/pakistan-strikes-terrorist-hideouts-in-afghanistan/20260315.htm
+              - img "Pakistan Confirms Military Action Against Terrorist Hideouts in Afghanistan" [ref=e308]
+          - heading "Pakistan Confirms Military Action Against Terrorist Hideouts in Afghanistan" [level=2] [ref=e309]:
+            - link "Pakistan Confirms Military Action Against Terrorist Hideouts in Afghanistan" [ref=e310]:
+              - /url: https://www.rediff.com/news/report/pakistan-strikes-terrorist-hideouts-in-afghanistan/20260315.htm
+          - paragraph [ref=e311]:
+            - link "More news stories >" [ref=e312]:
+              - /url: https://www.rediff.com/news
+        - generic [ref=e313]:
+          - heading "news" [level=4] [ref=e314]:
+            - link "news" [ref=e315]:
+              - /url: https://www.rediff.com/news
+          - heading "Odisha Cong MLAs 'offered' Rs 5 cr ahead of RS poll; 2 arrested" [level=5] [ref=e316]:
+            - link "Odisha Cong MLAs 'offered' Rs 5 cr ahead of RS poll; 2 arrested" [ref=e317]:
+              - /url: https://www.rediff.com/news/report/odisha-cong-mlas-offered-rs-5-cr-ahead-of-rs-poll-2-arrested/20260315.htm
+              - img "Odisha Cong MLAs 'offered' Rs 5 cr ahead of RS poll; 2 arrested" [ref=e318]
+          - heading "Odisha Cong MLAs 'offered' Rs 5 cr ahead of RS poll; 2 arrested" [level=2] [ref=e319]:
+            - link "Odisha Cong MLAs 'offered' Rs 5 cr ahead of RS poll; 2 arrested" [ref=e320]:
+              - /url: https://www.rediff.com/news/report/odisha-cong-mlas-offered-rs-5-cr-ahead-of-rs-poll-2-arrested/20260315.htm
+          - paragraph [ref=e321]:
+            - link "More news stories >" [ref=e322]:
+              - /url: https://www.rediff.com/news
+        - insertion [ref=e324]:
+          - link [ref=e325]:
+            - /url: ""
+    - generic [ref=e326]:
+      - text: © 2026 Rediff.com India Limited. All rights reserved. |
+      - link "Disclaimer" [ref=e327]:
+        - /url: http://in.rediff.com/disclaim.htm
+      - text: "|"
+      - link "Privacy Policy" [ref=e328]:
+        - /url: http://www.rediff.com/w3c/policy.html
+```
